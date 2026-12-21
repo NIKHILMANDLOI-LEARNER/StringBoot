@@ -8,11 +8,11 @@
 		<version>4.2.0</version>
 		<relativePath/> <!-- lookup parent from repository -->
 	</parent>
-	<groupId>com.homemade</groupId>
+	<groupId>edu.sst</groupId>
 	<artifactId>home_made</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
-	<name/>
-	<description/>
+	<name>Independent Makers Marketplace</name>
+	<description>Spring Boot Lab 02 - Independent Makers Marketplace</description>
 	<url/>
 	<licenses>
 		<license/>
@@ -37,6 +37,12 @@
 		<dependency>
 			<groupId>org.springframework.boot</groupId>
 			<artifactId>spring-boot-starter-webmvc</artifactId>
+		</dependency>
+
+		<dependency>
+			<groupId>com.h2database</groupId>
+			<artifactId>h2</artifactId>
+			<scope>runtime</scope>
 		</dependency>
 
 		<dependency>
